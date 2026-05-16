@@ -6,6 +6,38 @@ __pycache__/
 # C extensions
 *.so
 
+# Data
+data/
+*.csv
+*.npy
+
+# Model artifacts (in case you add saving later)
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Plots / outputs (if you start saving them)
+*.png
+*.jpg
+outputs/
+figures/
 # Distribution / packaging
 .Python
 build/
